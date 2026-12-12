@@ -25,13 +25,13 @@ The plugin has no server, connector, scraper or code. It is one instruction file
 
 1. Go to [claude.ai/customize](https://claude.ai/customize) and open **Plugins**.
 2. Select **Add**, then **Add marketplace**, then **Add from a repository**.
-3. Enter `RRonium/moneycontrol-claude-duet-connector`.
+3. Enter `RRonium/market-update-claude-duet-connector`.
 4. Add **Wall to Dalal** from the marketplace.
 
 **In Claude Code**
 
 ```
-/plugin marketplace add RRonium/moneycontrol-claude-duet-connector
+/plugin marketplace add RRonium/market-update-claude-duet-connector
 /plugin install wall-to-dalal@wall-to-dalal
 ```
 

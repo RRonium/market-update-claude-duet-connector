@@ -7,8 +7,8 @@
     "name": "Ron",
     "url": "https://github.com/RRonium"
   },
-  "homepage": "https://github.com/RRonium/moneycontrol-claude-duet-connector",
-  "repository": "https://github.com/RRonium/moneycontrol-claude-duet-connector",
+  "homepage": "https://github.com/RRonium/market-update-claude-duet-connector",
+  "repository": "https://github.com/RRonium/market-update-claude-duet-connector",
   "license": "MIT",
   "keywords": ["markets", "india", "usa", "nifty", "sensex", "s&p-500", "morning-brief"]
 }
