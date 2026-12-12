@@ -1,0 +1,16 @@
+{
+  "name": "wall-to-dalal",
+  "description": "Marketplace for the Wall to Dalal morning market brief plugin.",
+  "owner": {
+    "name": "Ron",
+    "url": "https://github.com/RRonium"
+  },
+  "plugins": [
+    {
+      "name": "wall-to-dalal",
+      "source": "./",
+      "description": "A weekday morning world market brief for India, focused on the USA and India.",
+      "category": "productivity"
+    }
+  ]
+}
